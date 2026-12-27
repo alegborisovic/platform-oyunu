@@ -2,10 +2,6 @@
 
 <img src="gorseller/bas.jpg" width="720" alt="Oyunun son hâlinden bir kare">
 
-## [Oyunu hemen oyna](https://alegborisovic.github.io/platform-oyunu/)
-
-Bilgisayarda ok tuşları ve boşluk, telefonda ekrandaki düğmeler. Üstteki oklarla dokuz adımın arasında gez, C tuşu kamerayı geri çeker.
-
 Yapay zekâya platform oyunu yaptırmak için 1 başlangıç promptu ve 9 teknik prompt. Her birinde gerçek ölçüler, çalışan kod, bilinen tuzaklar ve kontrol listesi var. Aşağıdaki bütün kareler bu koddan çıktı, hazır görsel ya da model kullanılmıyor.
 
 ## Nasıl kullanılır
