@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="tr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>Zıpla</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0b0c10; touch-action: none; user-select: none; -webkit-user-select: none; font: 600 15px system-ui, sans-serif; color: #fff; }
+  canvas { display: block; }
+  #bilgi { position: fixed; left: 50%; top: 14px; transform: translateX(-50%); display: flex; gap: 6px; white-space: nowrap; }
+  #bilgi a, #bilgi span, #skor { padding: 9px 13px; border-radius: 10px; background: #0009; color: #fff; text-decoration: none; }
+  #skor { position: fixed; left: 50%; top: 62px; transform: translateX(-50%); white-space: nowrap; }
+  .d { position: fixed; bottom: 26px; width: 74px; height: 74px; border: 0; border-radius: 50%; background: #fff3; color: #fff; font-size: 28px; touch-action: none; }
+  @media (hover: hover) and (pointer: fine) { .d { display: none; } }
+</style>
+<div id="bilgi"></div><div id="skor"></div>
+<button class="d" data-t="sol" style="left:20px" aria-label="Sola git">‹</button>
+<button class="d" data-t="sag" style="left:108px" aria-label="Sağa git">›</button>
+<button class="d" data-t="zipla" style="right:20px" aria-label="Zıpla">↑</button>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.188.0/examples/jsm/"
+} }
+</script>
+<script type="module" src="./main.js"></script>
+</html>
