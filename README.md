@@ -18,9 +18,15 @@ Promptun tamamını kopyalamak için kutunun sağ üstündeki kopyala düğmesin
 python3 -m http.server 8000
 ```
 
+## Ne alırsın, ne almazsın
+
+- **Promptları sırayla, eksiksiz verirsen:** Videodaki oyunu alırsın. Videonun kamera açıları, ağır çekimi ve ekrandaki yazıları oyunda yok.
+- **Yalnız terimleri yazarsan:** "Collision ekle, parallax ekle" demek bu oyunu çıkarmaz. Terimler neyi isteyeceğini söyler, sonucu aşağıdaki promptların içindeki ölçüler ve kod verir.
+- **Kendi oyununa eklersen:** Aynı teknikleri alırsın, aynı görüntüyü değil. Sonuç senin oyununa ve kullandığın araca göre değişir.
+
 ## Nerede denendi
 
-Promptlardaki kod bu sayfadan geri çekilip sıfırdan kuruldu, on hâlin hepsi ayrı ayrı açıldı. Kodla oynayan bir test oyuncusu 2. adımdan itibaren her hâlde bölümü baştan sona, düşmeden bitirdi. Konsolda hata çıkmadı. Three.js 0.188.0, Chromium, MacBook M1. Son adım 390 x 844 boyutta saniyede yaklaşık 119 kare çalıştı. Gerçek telefonda ve Safari'de denenmedi. Yapay zekâ kodu kısaltır ya da değiştirirse sonuç farklı olabilir, o yüzden promptlar "aynen oluştur" diyor.
+Boş bir klasörde sıfırdan açılan bir yapay zekâ (Claude Sonnet) 10 promptu sırayla uyguladı, bir kez denendi. Yazdığı kod buradakiyle aynı çıktı, on hâlin hepsi açıldı. Kodla oynayan bir test oyuncusu 2. adımdan itibaren her hâlde bölümü baştan sona, düşmeden bitirdi. Konsolda hata çıkmadı. Three.js 0.188.0, Chromium, MacBook M1. Son adım 390 x 844 boyutta saniyede yaklaşık 119 kare çalıştı. Gerçek telefonda ve Safari'de denenmedi. Başka yapay zekâlarla denenmedi. Kullandığın araç kodu kısaltır ya da değiştirirse sonuç farklı olabilir, o yüzden promptlar "aynen oluştur" diyor.
 
 ## Başlangıç
 
